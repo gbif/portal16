@@ -1,5 +1,6 @@
 # Portal 2016
-The GBIF.org website.
+
+The GBIF.org website, used from August 2017 until July 2026 when it was replaced by [gbif-web](https://github.com/gbif/gbif-web/).
 
 ## Install, build and run
 
